@@ -1,0 +1,71 @@
+{
+  "best_model": "Ridge",
+  "dataset_source": "Synthetic fallback (mirip skema California Housing karena sandbox offline)",
+  "feature_names": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "target_name": "MedHouseVal",
+  "best_params": {
+    "model__alpha": 0.1
+  },
+  "metrics": [
+    {
+      "Model": "Ridge",
+      "CV_RMSE": 0.4563,
+      "Test_RMSE": 0.4427,
+      "Test_MAE": 0.3486,
+      "Test_R2": 0.8565
+    },
+    {
+      "Model": "HistGradientBoosting",
+      "CV_RMSE": 0.4729,
+      "Test_RMSE": 0.4556,
+      "Test_MAE": 0.3672,
+      "Test_R2": 0.848
+    },
+    {
+      "Model": "RandomForestRegressor",
+      "CV_RMSE": 0.4803,
+      "Test_RMSE": 0.4598,
+      "Test_MAE": 0.3684,
+      "Test_R2": 0.8451
+    }
+  ],
+  "feature_means": {
+    "MedInc": 3.918139,
+    "HouseAge": 25.919062,
+    "AveRooms": 5.036042,
+    "AveBedrms": 1.255386,
+    "Population": 1432.717509,
+    "AveOccup": 3.016122,
+    "Latitude": 37.287529,
+    "Longitude": -119.347311
+  },
+  "feature_min": {
+    "MedInc": 0.5,
+    "HouseAge": 1.0,
+    "AveRooms": 1.5,
+    "AveBedrms": 0.661723,
+    "Population": 82.264191,
+    "AveOccup": 1.0,
+    "Latitude": 32.500448,
+    "Longitude": -124.298574
+  },
+  "feature_max": {
+    "MedInc": 15.0,
+    "HouseAge": 52.0,
+    "AveRooms": 14.204491,
+    "AveBedrms": 1.914152,
+    "Population": 9016.748699,
+    "AveOccup": 7.468527,
+    "Latitude": 41.999592,
+    "Longitude": -114.302222
+  }
+}
